@@ -1,0 +1,296 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+}
+
+
+
+/* HERO SECTION */
+.hero {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 0 20px;
+}
+
+.hero_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.hero_top h1 {
+    font-family: "Cal Sans", sans-serif;
+    font-size: 50px;
+}
+
+.hero_top h5 {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+}
+
+.hero_bottom {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    margin-top: 100px;
+}
+
+.hero_bottom h3 {
+    font-size: 25px;
+}
+
+.hero_bottom img {
+    width: 550px;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+
+
+
+
+/* MY WORKS SECTION */
+.works {
+    padding: 0 50px;
+}
+
+.works_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.works_top h1 {
+    font-family: "Cal Sans", sans-serif;
+    font-size: 50px;
+}
+
+.works_top h5 {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+}
+
+.divider {
+    border: none;
+    height: 2px;
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.works_bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    gap: 50px;
+}
+
+.works_bottom .project {
+    display: flex;
+    flex-direction: column;
+}
+
+.works_bottom .project img {
+    width: 500px;
+    max-width: 100%;
+    border-radius: 36px;
+}
+
+
+.works_bottom .project .project_info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.works_bottom .project h2 {
+    font-family: "Cal Sans", sans-serif;
+    font-size: 20px;
+}
+
+.works_bottom .project p {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* REVIEWS SECTION */
+.reviews {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 0 50px;
+}
+
+.reviews_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.reviews .divider {
+    border: none;
+    height: 2px;
+    background-color: #000000;
+    width: 100%;
+}
+
+.reviews_top h1 {
+    font-family: "Cal Sans", sans-serif;
+    font-size: 50px;
+}
+
+.reviews_top h5 {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+}
+
+
+.reviews_bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    gap: 50px;
+}
+
+
+.reviews_bottom .review {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 20px 20px;
+    border-radius: 30px;
+    width: 1000px;
+    max-width: 100%;
+}
+
+.reviews_bottom .review .review_top p {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+}
+
+.reviews_bottom .review .review_bottom h2 {
+    font-family: "Cal Sans", sans-serif;
+    font-size: 20px;
+}
+
+
+
+.reviews_bottom .review .review_bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reviews_bottom .review .review_bottom img {
+    border-radius: 20px;
+    width: 100px;
+    max-width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ABOUT SECTION */
+.about {
+    padding: 0 50px;
+    padding-bottom: 100px;
+}
+
+.about_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.about_top h1 {
+    font-family: "Cal Sans", sans-serif;
+    font-size: 50px;
+}
+
+.about_top h5 {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+}
+
+.about_middle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 0;
+}
+
+.about_middle h1 {
+    font-family: "Cal Sans", sans-serif;
+    font-size: 50px;
+    text-align: center;
+}
+
+.about_middle img {
+    width: 1600px;
+    max-width: 100%;
+    border-radius: 20px;
+}
+
+.about_bottom {
+    display: flex;
+    gap: 50px;
+}
+
+.about_bottom p {
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+}
